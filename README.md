@@ -46,6 +46,9 @@ curriculum decisions, and a 30-day starting plan:
   written FERPA confirmation
 - Academic-integrity guidance informed by research on
   AI-detector false positives
+- Teacher quick-start moves, tool-access equity rules,
+  and a student AI chat-logging policy drawn from MIT's
+  2026 report
 - Curriculum gap mapping, capstone design, faculty
   development, and succession planning
 - Funding considerations for universities and
@@ -58,8 +61,9 @@ curriculum decisions, and a 30-day starting plan:
 The toolkit designs were stress-tested across six
 stakeholder roles and five revision rounds. They draw on
 UNESCO's Guidance for Generative AI in Education, CSTA
-standards, AI4K12 grade bands, and TeachAI policy
-guidance.
+standards, AI4K12 grade bands, TeachAI policy guidance,
+and MIT's 2026 Ad Hoc Committee Report on AI Use in
+Teaching, Learning, and Research Training.
 
 The research base includes:
 
@@ -74,6 +78,10 @@ The research base includes:
   Lab's Canaries in the Coal Mine, alongside studies by
   Liang et al., Scarfe et al., Lee et al., and Wharton's
   Shaw and Nave
+- MIT's Ad Hoc Committee Report on AI in Teaching,
+  Learning, and Research Training (2026), with the MIT
+  Teaching + Learning Lab's Actionable Companion, in both
+  editions
 - EDUCAUSE, MIT Open Learning and OpenCourseWare, OpenAI
   Academy, and the MIT AI Risk Initiative in the
   university edition
