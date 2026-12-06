@@ -13,7 +13,7 @@ Two toolkits. No paywall. No consultant required.
 **The High School AI Readiness Toolkit | For
 Superintendents, Principals, School Boards and
 Education Leaders**
-[Download PDF](Before%20You%20Launch%20-%20AI%20in%20Schools.pdf)
+[Download PDF](The%20High%20School%20AI%20Readiness%20Toolkit%20v3.5.pdf)
 
 **The University AI Readiness Toolkit | For Presidents,
 Provosts, Chancellors, Trustees and Higher-Education
@@ -95,8 +95,7 @@ research connects to the recommendations.
 
 Tried any part of it? A short note on what worked and
 what broke helps more than praise:
-https://docs.google.com/forms/d/e/1FAIpQLSdIVyqRYEjWqu02
-_I-93HYOFozQmh71NQ9FYhUudxix_7fhng/viewform
+https://docs.google.com/forms/d/e/1FAIpQLSdIVyqRYEjWqu02_I-93HYOFozQmh71NQ9FYhUudxix_7fhng/viewform
 
 ---
 
