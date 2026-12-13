@@ -18,7 +18,7 @@ Education Leaders**
 **The University AI Readiness Toolkit | For Presidents,
 Provosts, Chancellors, Trustees and Higher-Education
 Leaders**
-[Download PDF](Before%20You%20Launch%20-%20AI%20in%20Higher%20Education.pdf)
+[Download PDF](The%20University%20AI%20Readiness%20Toolkit%20v4.0.pdf)
 
 **High School Executive Overview | One page for boards
 and higher-level decision-makers**
