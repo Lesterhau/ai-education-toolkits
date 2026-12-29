@@ -105,7 +105,7 @@ Ryan Lester | [RL Perspectives](https://rlperspectives.com)
 Navy Master Training Specialist · Economist · Houston, TX
 Contact: lesteryan@gmail.com
 
-Built with AI. Stress-tested across six stakeholder roles
+Stress-tested across six stakeholder roles
 and five revision rounds before publication.
 
 ---
